@@ -58,6 +58,13 @@
   .section-title { font-size: clamp(2rem, 6vw, 3.25rem); font-weight: 800; line-height: 1; letter-spacing: -.03em; }
   .projects { padding-block: clamp(3.5rem, 8vw, 6rem) 0; }
   .projects > p { color: var(--muted); max-width: 38rem; margin-top: 1rem; }
+  .project { display: grid; gap: 1.75rem; padding-block: clamp(2.5rem, 6vw, 4.5rem); border-bottom: 1px solid var(--line); }
+  .project:last-child { border-bottom: 0; }
+  .project h3 { font-size: clamp(1.6rem, 4vw, 2.25rem); font-weight: 700; line-height: 1.1; letter-spacing: -.02em; }
+  .project .text { display: grid; gap: 1rem; align-content: start; }
+  .stack { color: var(--muted); font-size: 1rem; }
+  .project .more { font-weight: 600; }
+  .project img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 </style>
 </head>
 <body>
