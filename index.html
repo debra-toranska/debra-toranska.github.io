@@ -31,8 +31,6 @@
 }
 </script>
 <style>
-  ul { padding-left: 1.25rem; margin: 0; }
-  li { margin: .35rem 0; }
   @font-face { font-family: "Bricolage Grotesque"; src: url("fonts/bricolage-grotesque.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
   :root { color-scheme: light dark; --marigold: #f6b92b; --aubergine: #2c1238; --bg: #fff; --text: #2c1238; --muted: #65526e; --line: #d9d0dd; --note: #f3eef5; }
   @media (prefers-color-scheme: dark) {
@@ -75,6 +73,12 @@
     .wide h3 { grid-column: 1 / -1; }
     .wide .limit { grid-row: 2 / span 3; grid-column: 2; align-self: start; }
   }
+
+  .about { background: var(--aubergine); color: #f5eef7; padding-block: clamp(3.5rem, 8vw, 6rem); }
+  .about .wrap { display: grid; gap: 2rem 3.5rem; }
+  .about p + p { margin-top: 1rem; }
+  .about .section-title { color: var(--marigold); }
+  @media (min-width: 52rem) { .about .wrap { grid-template-columns: 1fr 1fr; } }
 </style>
 </head>
 <body>
@@ -129,22 +133,15 @@
     </article>
   </section>
 
-  <div class="wrap">
-  <h2>What I work on</h2>
-  <ul>
-    <li>Artificial intelligence and machine learning</li>
-    <li>Agentic AI and LLM applications</li>
-    <li>Python and TypeScript</li>
-    <li>Responsible AI and human-in-the-loop systems</li>
-    <li>AI for social good</li>
-  </ul>
-
-  <h2>Find me</h2>
-  <ul>
-    <li><a href="https://github.com/debra-toranska">GitHub: debra-toranska</a></li>
-    <li><a href="https://www.linkedin.com/in/debra-toranska-5a184bb9/">LinkedIn: Debra Toranska</a></li>
-  </ul>
-  </div>
+  <section class="about" aria-labelledby="about">
+    <div class="wrap">
+      <h2 class="section-title" id="about">What I work on</h2>
+      <div>
+        <p>Agentic AI and LLM applications, machine learning, and responsible AI that keeps people in charge of the decisions. I mostly use Python and TypeScript, and I care most about AI for social good.</p>
+        <p>You can find me on <a href="https://github.com/debra-toranska">GitHub</a> or message me on <a href="https://www.linkedin.com/in/debra-toranska-5a184bb9/">LinkedIn</a>.</p>
+      </div>
+    </div>
+  </section>
 </main>
 </body>
 </html>
