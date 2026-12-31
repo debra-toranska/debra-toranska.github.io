@@ -31,10 +31,6 @@
 }
 </script>
 <style>
-  :root { --bg: #fbf8f0; --text: #2e2a26; --muted: #5f5a50; --accent: #9c4a26; --line: #d5d5c3; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #1d1f1a; --text: #f1ede2; --muted: #b9b6a6; --accent: #eb9a72; --line: #41453a; }
-  }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--text); font: 1.125rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
   main { max-width: 40rem; margin: 0 auto; padding: clamp(2.5rem, 10vw, 6rem) 1.5rem; }
@@ -47,6 +43,9 @@
   a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
   @font-face { font-family: "Bricolage Grotesque"; src: url("fonts/bricolage-grotesque.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
   :root { color-scheme: light dark; --marigold: #f6b92b; --aubergine: #2c1238; --bg: #fff; --text: #2c1238; --muted: #65526e; --line: #d9d0dd; --note: #f3eef5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1f0c28; --text: #f5eef7; --muted: #c3b2ca; --line: #4c3557; --note: #321740; }
+  }
   h1, h2, h3 { text-wrap: balance; }
 </style>
 </head>
